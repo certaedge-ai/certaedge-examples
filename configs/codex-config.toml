@@ -1,0 +1,11 @@
+# Example Codex CLI provider configuration for CertaEdge
+# Full guide: https://docs.certaedge.com/en/tools/codex.html
+
+model = "gpt-6.1-sol"
+model_provider = "certaedge"
+
+[model_providers.certaedge]
+name = "CertaEdge"
+base_url = "https://certaedge.com/v1"
+env_key = "CERTAEDGE_API_KEY"
+wire_api = "responses"

@@ -1,0 +1,7 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://certaedge.com",
+    "ANTHROPIC_AUTH_TOKEN": "sk-YOUR_API_KEY",
+    "ANTHROPIC_MODEL": "deepseek-v4-pro"
+  }
+}
